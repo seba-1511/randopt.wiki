@@ -4,10 +4,10 @@
 
 # Tutorials
 
-* [Understanding Randopt]()
-* [Managing Experiments]()
-* [Analyzing Results]()
-* [Optimizing Hyper-params]()
+* [Understanding Randopt](understanding_randopt)
+* [Managing Experiments](managing_experiments)
+* [Visualizing Results](visualizing_results)
+* [Optimizing Hyper-params](optimizing_hyper-params)
 
 # Documentation
 
