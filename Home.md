@@ -43,7 +43,7 @@ Randopt aims to simplify the typical machine learning workflow.
 </ul>
 </td>
 <td style="text-align:center;">
-<p style="text-align:center;">
+<p align="center">
 <img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/ml_loop.png" width="100%" />
 </p>
 </td>
@@ -69,7 +69,7 @@ The rest of this document describes the overall pipeline of randopt and uses it 
 
 # Simple Example
 
-<p style="text-align:center;">
+<p align="center">
 <img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/pipeline.png" width="75%" />
 </p>
 
