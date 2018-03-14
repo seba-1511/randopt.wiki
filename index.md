@@ -1,5 +1,5 @@
 <div style="text-align:center;">
-![](https://github.com/seba-1511/randopt/blob/wiki/assets/images/logo.png)
+<p align="center"><img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/logo.png" /></p>
 </div>
 
 --------------------------------------------------------------------------------
