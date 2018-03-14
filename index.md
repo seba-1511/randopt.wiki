@@ -1,10 +1,8 @@
-% randopt
-% 
-% November 20, 2016
-
 <div style="text-align:center;">
-![](./figs/randopt.png)
+![](https://github.com/seba-1511/randopt/blob/wiki/assets/images/logo.png)
 </div>
+
+--------------------------------------------------------------------------------
 
 # Introduction
 
