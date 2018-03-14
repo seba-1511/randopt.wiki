@@ -204,7 +204,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10abe00d0>)
+def top(self, count, fn=<function <lambda> at 0x10a53c6a8>)
 
 ```
 
