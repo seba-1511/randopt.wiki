@@ -33,9 +33,9 @@ Randopt aims to simplify the typical machine learning workflow.
 <tr style="border:solid white 0px;">
 <td style="border:solid white 0px;width:30%;">
 <ul>
-<li> *Code* a new experiment.</li>
-<li> *Run* the experiment and obtain results.</li>
-<li> *Analyse* results and come up with improved parameters.</li>
+<li> <i>Code</i> a new experiment.</li>
+<li> <i>Run</i> the experiment and obtain results.</li>
+<li> <i>Analyse</i> results and come up with improved parameters.</li>
 </ul>
 </td>
 <td style="text-align:center;border:solid white 0px;">
