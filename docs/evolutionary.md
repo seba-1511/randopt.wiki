@@ -247,7 +247,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x102629158>)
+def top(self, count, fn=<function <lambda> at 0x10808d158>)
 
 ```
 
@@ -498,7 +498,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x102629158>)
+def top(self, count, fn=<function <lambda> at 0x10808d158>)
 
 ```
 
