@@ -4,14 +4,14 @@
 
 # Tutorials
 
-* [Understanding Randopt](understanding_randopt)
-* [Managing Experiments](managing_experiments)
-* [Visualizing Results](visualizing_results)
-* [Optimizing Hyper-params](optimizing_hyper-params)
+* [Understanding Randopt](Understanding-Randopt)
+* [Managing Experiments](Managing-Experiments)
+* [Visualizing Results](Visualizing-Results)
+* [Optimizing Hyperparams](Optimizing-Hyperparams)
 
 # Documentation
 
-* [Experiment Class](experiment)
-* [Evolutionary Class](evolutionary)
-* [GridSearch Class](grid_search)
-* [Samplers Class](samplers)
+* [Experiment Class](Experiment)
+* [Evolutionary Class](Evolutionary)
+* [GridSearch Class](GridSearch)
+* [Samplers Class](Samplers)
