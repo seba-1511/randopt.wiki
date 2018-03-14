@@ -53,6 +53,7 @@ Randopt aims to simplify the typical machine learning workflow.
 <br />
 It tackles this goal by solving the following three challenges.
 <br />
+<br />
 
 **Manageable result data**
 It is common for machine learning practitioners to run dozens to thousands of experiments for a given task. Logging all these results is a hassle, especially in a distributed environment. Randopt addresses this problem by assigning to each experiment a folder and dumping all result data in a dedicated JSON file.
@@ -69,7 +70,7 @@ The rest of this document describes the overall pipeline of randopt and uses it 
 # Simple Example
 
 <center>
-<img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/pipeline.png" width="100%" />
+<img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/pipeline.png" width="75%" />
 </center>
 
 # Roadmap
