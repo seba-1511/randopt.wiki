@@ -229,7 +229,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10ca84048>)
+def top(self, count, fn=<function <lambda> at 0x10e649048>)
 
 ```
 
@@ -247,62 +247,6 @@ Return type:
 
 Example:
     e.top(3)
-
-
-
-
-## Class OptResult
-OptResult(value, params)
-
-
-## Class Uniform
-Description:
-    Generates a randomly sampled value from low to high with equal probability.
-
-Parameters:
-    low - minimum value
-    high - maximum value
-    dtype - data type (float by default)
-
-Return type:
-    n/a
-
-Example:
-    randopt.Uniform(low=-1.0, high=1.0, dtype='float')
-### get\_state
-```py
-
-def get_state(self)
-
-```
-
-
-
-### sample
-```py
-
-def sample(self)
-
-```
-
-
-
-### seed
-```py
-
-def seed(self, seed_val)
-
-```
-
-
-
-### set\_state
-```py
-
-def set_state(self, state)
-
-```
-
 
 
 
