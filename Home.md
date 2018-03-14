@@ -48,6 +48,7 @@ Randopt aims to simplify the typical machine learning workflow.
 </tr>
 </table>
 
+<br />
 It tackles this goal by solving the following three challenges.
 
 **Manageable result data**
