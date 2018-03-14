@@ -1,13 +1,13 @@
 # Randopt Wiki
 
-* [Home]()
+* [Home](Home)
 
 # Tutorials
 
 * [Understanding Randopt]()
 * [Managing Experiments]()
-* [Using Roviz]()
-* [Using Ropt]()
+* [Analyzing Results]()
+* [Optimizing Hyper-params]()
 
 # Documentation
 
