@@ -10,23 +10,6 @@ Randopt is a python package that will help you manage and run experiments. On to
 
 Randopt is still in its early days and we are working on adding more features while keeping the current streamlined workflow.
 
-# Installation
-
-No dependencies. To install randopt run
-
-```shell
-pip install randopt
-```
-
-Or if you want to install the latest development version, follow these instructions.
-
-1. `git clone https://github.com/seba-1511/randopt/`
-2. `cd randopt`
-3. `git checkout dev`
-4. `python setup.py develop`
-
-Code sources are available on the [GitHub repo](https://github.com/seba-1511/randopt/).
-
 # Overview
 
 Randopt aims to simplify the typical machine learning workflow.
@@ -64,7 +47,24 @@ Finding good hyper-parameters is crucial to any machine learning application. Bu
 **Experimental analysis**
 While automated tools can bring you a long way, nothing beats careful human analysis. Randopt offers programmatic and Web visualization interfaces to allow you to rapidly swift through your results data and find why your model is not converging.
 
-The rest of this document describes the overall pipeline of randopt and uses it to  solve a simple example. Tutorials in the sidebar provide in-depth coverage of each of randopt's features.
+The rest of this document provides installation instructions and describes the overall pipeline of randopt to  solve a simple example. Tutorials in the sidebar provide in-depth coverage of each of randopt's features.
+
+# Installation
+
+No dependencies. To install randopt run
+
+```shell
+pip install randopt
+```
+
+Or if you want to install the latest development version, follow these instructions.
+
+1. `git clone https://github.com/seba-1511/randopt/`
+2. `cd randopt`
+3. `git checkout dev`
+4. `python setup.py develop`
+
+Code sources are available on the [GitHub repo](https://github.com/seba-1511/randopt/).
 
 
 # Simple Example
