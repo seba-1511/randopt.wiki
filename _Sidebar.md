@@ -4,7 +4,6 @@
 
 # Tutorials
 
-* [Understanding Randopt](Understanding-Randopt)
 * [Managing Experiments](Managing-Experiments)
 * [Visualizing Results](Visualizing-Results)
 * [Optimizing Hyperparams](Optimizing-Hyperparams)
