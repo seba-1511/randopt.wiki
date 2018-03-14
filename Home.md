@@ -68,5 +68,9 @@ The rest of this document describes the overall pipeline of randopt and uses it 
 
 # Simple Example
 
+<center>
+<img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/pipeline.png" width="100%" />
+</center>
+
 # Roadmap
 To follow the development of randopt, head to the [issue tracker](https://github.com/seba-1511/randopt/issues). We also happily [welcome contributions](https://github.com/seba-1511/randopt/blob/master/CONTRIBUTING.md) in case your favorite feature is missing.
