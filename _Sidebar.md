@@ -5,8 +5,8 @@
 # Tutorials
 
 * [Managing Experiments](Managing-Experiments)
-* [Visualizing Results](Visualizing-Results)
 * [Optimizing Hyperparams](Optimizing-Hyperparams)
+* [Visualizing Results](Visualizing-Results)
 
 # Documentation
 
