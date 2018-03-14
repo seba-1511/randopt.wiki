@@ -11,7 +11,7 @@
 
 # Documentation
 
-* [Experiment Class](Experiment-Docs)
-* [Evolutionary Class](Evolutionary-Docs)
-* [GridSearch Class](GridSearch-Docs)
-* [Samplers Class](Samplers-Docs)
+* [Experiment](Experiment-Docs)
+* [Evolutionary](Evolutionary-Docs)
+* [GridSearch](GridSearch-Docs)
+* [Samplers](Samplers-Docs)
