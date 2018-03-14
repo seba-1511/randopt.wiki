@@ -43,9 +43,9 @@ Randopt aims to simplify the typical machine learning workflow.
 </ul>
 </td>
 <td style="text-align:center;">
-<center>
+<p style="text-align:center;">
 <img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/ml_loop.png" width="100%" />
-</center>
+</p>
 </td>
 </tr>
 </table>
@@ -69,9 +69,9 @@ The rest of this document describes the overall pipeline of randopt and uses it 
 
 # Simple Example
 
-<center>
+<p style="text-align:center;">
 <img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/pipeline.png" width="75%" />
-</center>
+</p>
 
 # Roadmap
 To follow the development of randopt, head to the [issue tracker](https://github.com/seba-1511/randopt/issues). We also happily [welcome contributions](https://github.com/seba-1511/randopt/blob/master/CONTRIBUTING.md) in case your favorite feature is missing.
