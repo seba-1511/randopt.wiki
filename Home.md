@@ -30,15 +30,15 @@ Code sources are available on the [GitHub repo](https://github.com/seba-1511/ran
 Randopt aims to simplify the typical machine learning workflow.
 
 <table border="none">
-<tr style="border:solid white 0px;">
-<td style="border:solid white 0px;width:30%;">
+<tr style="border:none;">
+<td style="border:none;width:30%;">
 <ul>
 <li> <i>Code</i> a new experiment.</li>
 <li> <i>Run</i> the experiment and obtain results.</li>
 <li> <i>Analyse</i> results and come up with improved parameters.</li>
 </ul>
 </td>
-<td style="text-align:center;border:solid white 0px;">
+<td style="text-align:center;border-style:none;">
 <center>
 <img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/ml_loop.png" width="75%" />
 </center>
