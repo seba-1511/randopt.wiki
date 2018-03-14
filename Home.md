@@ -29,7 +29,7 @@ Code sources are available on the [GitHub repo](https://github.com/seba-1511/ran
 
 Randopt aims to simplify the typical machine learning workflow.
 
-<table border="none">
+<table border="0">
 <tr style="border:none;">
 <td style="border:none;width:30%;">
 <ul>
