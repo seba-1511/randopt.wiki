@@ -212,7 +212,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x1078c70d0>)
+def top(self, count, fn=<function <lambda> at 0x1073580d0>)
 
 ```
 
