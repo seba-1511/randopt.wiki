@@ -12,6 +12,6 @@
 # Documentation
 
 * [Experiment Class](experiment)
-* [Evolutionary Class](https://github.com/seba-1511/randopt/wiki/evolutionary)
-* [GridSearch Class]()
-* [Samplers Class]()
+* [Evolutionary Class](evolutionary)
+* [GridSearch Class](grid_search)
+* [Samplers Class](samplers)

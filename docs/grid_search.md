@@ -1,4 +1,4 @@
-# randopt.experiment.grid_search Documentation
+# GridSearch Documentation
 
 ## Class GridSearch
 Performs a grid-search on the parameters of a given experiment.
@@ -212,7 +212,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x102adc0d0>)
+def top(self, count, fn=<function <lambda> at 0x1097210d0>)
 
 ```
 
