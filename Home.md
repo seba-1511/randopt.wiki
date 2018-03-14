@@ -33,9 +33,11 @@ Randopt aims to simplify the typical machine learning workflow.
 <p align="center"><img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/ml_loop.png" width="50%" /></p>
 </div>
 
+<div style="float:left;">
 * *Code* a new experiment.
 * *Run* the experiment and obtain results.
 * *Analyse* results and come up with improved parameters.
+</div>
 
 It tackles this goal by solving the following three challenges.
 
