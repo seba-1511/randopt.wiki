@@ -29,7 +29,7 @@ Code sources are available on the [GitHub repo](https://github.com/seba-1511/ran
 
 Randopt aims to simplify the machine learning workflow.
 
-![Machine Learning Workflow](https://github.com/seba-1511/randopt/blob/wiki/assets/images/ml_loop.png)
+<p align="center"><img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/ml_loop.png" width="50%" /></p>
 
 It tackles this goal by solving the following three challenges.
 
