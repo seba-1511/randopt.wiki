@@ -10,7 +10,7 @@ Randopt is a python package that will help you manage and run experiments. On to
 
 # Installation
 
-No dependencies. To install randopt execute
+No dependencies. To install randopt run
 
 ```shell
 pip install randopt
@@ -27,18 +27,26 @@ Code sources are available on the [GitHub repo](https://github.com/seba-1511/ran
 
 # Overview
 
-Randopt aims to simplify the machine learning workflow.
+Randopt aims to simplify the typical machine learning workflow.
 
 <p align="center"><img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/ml_loop.png" width="50%" /></p>
 
+* *Code* a new experiment.
+* *Run* the experiment and obtain results.
+* *Analyse* results and come up with improved parameters.
+
 It tackles this goal by solving the following three challenges.
 
-* **Manageable result data**
+**Manageable result data**
 It is common for machine learning practitioners to run dozens to thousands of experiments for a given task. Logging all these results is a hassle, especially in a distributed environment. Randopt addresses this problem by assigning to each experiment a folder and dumping all result data in a dedicated JSON file.
-* **Hyperparameter search utilities**
+
+**Hyperparameter search utilities**
 Finding good hyper-parameters is crucial to any machine learning application. But this facet of machine learning is difficult, time-consuming, and sometimes closer to art than engineering. Randopt solves this issue via automated and flexible hyperparameter search tools.
-* **Experimental analysis**
-    While automated tools can bring you a long way, nothing beats careful human analysis. Randopt offers programmatic and Web visualization interfaces to allow you to rapidly swift through your results data and find why your model is not converging.
+
+**Experimental analysis**
+While automated tools can bring you a long way, nothing beats careful human analysis. Randopt offers programmatic and Web visualization interfaces to allow you to rapidly swift through your results data and find why your model is not converging.
+
+In the rest of this docume
 
 
 
