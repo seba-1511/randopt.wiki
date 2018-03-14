@@ -2,6 +2,17 @@
 Performs a grid-search on the parameters of a given experiment.
 
 Only accepts `Choice` as parameter sampler.
+
+Parameters:
+
+* experiment - (Experiment) Experiment to wrap.
+
+Return type: n/a
+
+Example:
+
+    exp = Experiment('name', params={'lr': Choice([1, 2, 3])})
+    gs = GridSearch(exp)
 ### add\_result
 ```py
 
@@ -84,16 +95,14 @@ def refresh_index(self)
 
 
 
-Description:
-    Rebuilds the index of all executed experiments.
+Rebuilds the index of all executed experiments.
 
-Arguments:
-    n/a
+Parameters: n/a
 
-Returns:
-    n/a
+Returns: n/a
 
 Example:
+
     gs.refresh_index()
 
 
@@ -106,7 +115,17 @@ def sample(self, key)
 
 
 
-Given current params, choose the experiment that will fill the index
+Given current params, choose the experiment that will fill the index.
+
+Parameters:
+
+* key - (string) parameter to sample
+
+Return type: (float) new value of sampled parameter.
+
+Example:
+
+    gs.sample('x')
 
 TODO: This function is O(3n), but could be O(n).
 
@@ -204,7 +223,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10a53c6a8>)
+def top(self, count, fn=<function <lambda> at 0x107d756a8>)
 
 ```
 
