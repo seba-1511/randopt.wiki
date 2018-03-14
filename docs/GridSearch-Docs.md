@@ -23,17 +23,11 @@ def all_results(self)
 
 
 
-Description:
+Iterates through all previous results in no specific order
 
-    Iterates through all previous results in no specific order
+Parameters: n/a
 
-Parameters:
-
-    n/a
-
-Return type:
-
-    iterator
+Return type: iterator
 
 Example:
 
@@ -50,17 +44,11 @@ def maximum(self)
 
 
 
-Description:
+Returns the maximum result from saved results.
 
-    Returns the maximum result after experimentation
+Parameters: n/a
 
-Parameters:
-
-    n/a
-
-Return type:
-
-    Maximum result
+Return type: float
 
 Example:
 
@@ -76,17 +64,11 @@ def minimum(self)
 
 
 
-Description:
+Returns the minimum result from saved results.
 
-    Returns the minimum result after experimentation
+Parameters: n/a
 
-Parameters:
-
-    n/a
-
-Return type:
-
-    Minimum result
+Return type: float
 
 Example:
 
@@ -153,17 +135,13 @@ def save_state(self, path)
 
 
 
-Description:
-
-    Saves the state of the random variables into a file.
+Saves the state of the random variables into a file.
 
 Parameters:
 
-    * path - target filepath
+* path - target filepath
 
-Return type:
-
-    n/a
+Return type: n/a
 
 Example:
 
@@ -179,17 +157,13 @@ def seed(self, seed)
 
 
 
-Description:
-
-    Manually set a seed value
+Manually set a seed value.
 
 Parameters:
 
-    * seed : integer
+* seed : int
 
-Return type:
-
-    n/a
+Return type: n/a
 
 Example:
 
@@ -214,17 +188,13 @@ def set_state(self, path)
 
 
 
-Description:
-
-    Sets the state of random variables from a file
+Sets the state of random variables from a file
 
 Parameters:
 
-    * path - target filepath
+* path - target filepath
 
-Return type:
-
-    n/a
+Return type: n/a
 
 Example:
 
@@ -234,24 +204,20 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10f3b90d0>)
+def top(self, count, fn=<function <lambda> at 0x10be600d0>)
 
 ```
 
 
 
-Description:
-
-    Returns the top count best results. By default, minimum
+Returns the top count best results. By default, minimum.
 
 Parameters:
 
-    * count - integer
-    * fn=leq,geq - optional, set to geq for maximal values
+* count - integer
+* fn=leq,geq - optional, set to geq for maximal values
 
-Return type:
-
-    dictionary of parameters
+Return type: dict of parameters
 
 Example:
 
