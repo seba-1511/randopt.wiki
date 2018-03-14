@@ -40,7 +40,7 @@ Randopt aims to simplify the typical machine learning workflow.
 </td>
 <td style="text-align:center;border-style:none;">
 <center>
-<img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/ml_loop.png" width="75%" />
+<img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/ml_loop.png" width="100%" />
 </center>
 </td>
 </tr>
