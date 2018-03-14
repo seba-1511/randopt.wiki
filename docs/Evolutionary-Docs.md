@@ -194,11 +194,11 @@ def save_state(self, path)
 
 Description:
 
-    Saves the state of the random variables into a file
+    Saves the state of the random variables into a file.
 
 Parameters:
 
-    path - target filepath
+    * path - target filepath
 
 Return type:
 
@@ -273,7 +273,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x1098670d0>)
+def top(self, count, fn=<function <lambda> at 0x103e5a0d0>)
 
 ```
 
