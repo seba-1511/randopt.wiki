@@ -1,19 +1,45 @@
-# GridSearch Documentation
+## Class Evolutionary
+Description:
+    Selects the best `elite_size` results according to `fitness()` from
+    the current experiment. Uniformly samples one of them as a parent, and
+    perturbs it using the experiment's samplers.
 
-## Class GridSearch
-Performs a grid-search on the parameters of a given experiment.
+    Note that in order to change parent, you should call experiment.sample_parent()
 
-Only accepts `Choice` as parameter sampler.
+Parameters:
+    experiment - experiment to wrap
+    elite_size - number of results to consider as parents
+    fitness - function to determine fitness of result
+
+Return type:
+    n/a
+
+Example:
+    evo = Evolutionary(experiment)
+    evo.sample_parent()
+    evo.sample_all_params()
+    evo.add_result(loss(evo.params))
 ### add\_result
 ```py
 
-def add_result(self, *args, **kwargs)
+def add_result(self, result, data=None)
 
 ```
 
 
 
-Same as Experiment.add_result but also refreshes the index.
+Description:
+    Generates a randomly sampled value for all specified parameters
+
+Parameters:
+    result - resultant value
+    data - dict of {result_name: value}
+
+Return type:
+    n/a
+
+Example:
+    e.add_result(loss)
 
 
 ### all\_results
@@ -83,28 +109,6 @@ Example:
     e.minimum()
 
 
-### refresh\_index
-```py
-
-def refresh_index(self)
-
-```
-
-
-
-Description:
-    Rebuilds the index of all executed experiments.
-
-Arguments:
-    n/a
-
-Returns:
-    n/a
-
-Example:
-    gs.refresh_index()
-
-
 ### sample
 ```py
 
@@ -114,9 +118,18 @@ def sample(self, key)
 
 
 
-Given current params, choose the experiment that will fill the index
+Description:
+    Generates a randomly sampled value for given parameter, which is
+    a sampled perturbation plus the value of the current parent.
 
-TODO: This function is O(3n), but could be O(n).
+Parameters:
+    key - name of randomly sampled parameter
+
+Return type:
+    Value of randomly generated value for specified sampler
+
+Example:
+    e.sample('iterations')
 
 
 ### sample\_all\_params
@@ -128,10 +141,30 @@ def sample_all_params(self)
 
 
 
-Similar to Experiment.sample_all_params()
+Similar to Experiment.sample_all_params() but the parent is
+re-sampled first.
 
-Returns the first configuration that has been executed less times than
-the others.
+
+### sample\_parent
+```py
+
+def sample_parent(self)
+
+```
+
+
+
+Description:
+    Sets and returns a parent from currently available results.
+
+Parameters:
+    n/a
+
+Return type:
+    The parent, as an OptResult
+
+Example:
+    evo.sample_parent()
 
 
 ### save\_state
@@ -212,7 +245,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x1073580d0>)
+def top(self, count, fn=<function <lambda> at 0x10388c0d0>)
 
 ```
 

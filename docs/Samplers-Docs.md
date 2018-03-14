@@ -1,5 +1,3 @@
-# randopt.samplers Documentation
-
 ## Class BetaVariate
 Description:
     Generates a randomly sampled value with specified mean and std based on a Beta distribution

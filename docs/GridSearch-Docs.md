@@ -1,43 +1,17 @@
-# Experiment Documentation
+## Class GridSearch
+Performs a grid-search on the parameters of a given experiment.
 
-## Class Experiment
-Description:
-    Initializes experiment
-
-Parameters:
-    name - name of experiment
-    params - dicitionary of parameter names to their random sampling functions
-
-Return type:
-    n/a
-
-Example:
-    e = ro.Experiment('neuralnet_ftp', {
-        'batch_size' : ro.Uniform(low=5.0, high=150.0, dtype='int'),
-        'iterations': ro.Normal(mean=1000.0, std=150.0, dtype='int'),
-        'learning_rate' : ro.Uniform(low=0.0001, high=0.01, dtype='float'),
-    })
+Only accepts `Choice` as parameter sampler.
 ### add\_result
 ```py
 
-def add_result(self, result, data=None)
+def add_result(self, *args, **kwargs)
 
 ```
 
 
 
-Description:
-    Generates a randomly sampled value for all specified parameters
-
-Parameters:
-    result - resultant value
-    data - dict of {result_name: value}
-
-Return type:
-    n/a
-
-Example:
-    e.add_result(loss)
+Same as Experiment.add_result but also refreshes the index.
 
 
 ### all\_results
@@ -107,6 +81,28 @@ Example:
     e.minimum()
 
 
+### refresh\_index
+```py
+
+def refresh_index(self)
+
+```
+
+
+
+Description:
+    Rebuilds the index of all executed experiments.
+
+Arguments:
+    n/a
+
+Returns:
+    n/a
+
+Example:
+    gs.refresh_index()
+
+
 ### sample
 ```py
 
@@ -116,17 +112,9 @@ def sample(self, key)
 
 
 
-Description:
-    Generates a randomly sampled value for given parameter
+Given current params, choose the experiment that will fill the index
 
-Parameters:
-    key - name of randomly sampled parameter
-
-Return type:
-    Value of randomly generated value for specified sampler
-
-Example:
-    e.sample('iterations')
+TODO: This function is O(3n), but could be O(n).
 
 
 ### sample\_all\_params
@@ -138,17 +126,10 @@ def sample_all_params(self)
 
 
 
-Description:
-    Generates a randomly sampled value for all specified parameters
+Similar to Experiment.sample_all_params()
 
-Parameters:
-    n/a
-
-Return type:
-    self.current
-
-Example:
-    e.sample_all_params()
+Returns the first configuration that has been executed less times than
+the others.
 
 
 ### save\_state
@@ -229,7 +210,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x106abc048>)
+def top(self, count, fn=<function <lambda> at 0x10179b0d0>)
 
 ```
 

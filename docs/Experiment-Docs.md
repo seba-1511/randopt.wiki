@@ -1,26 +1,20 @@
-# Evolutionary Documentation
-
-## Class Evolutionary
+## Class Experiment
 Description:
-    Selects the best `elite_size` results according to `fitness()` from
-    the current experiment. Uniformly samples one of them as a parent, and
-    perturbs it using the experiment's samplers.
-
-    Note that in order to change parent, you should call experiment.sample_parent()
+    Initializes experiment
 
 Parameters:
-    experiment - experiment to wrap
-    elite_size - number of results to consider as parents
-    fitness - function to determine fitness of result
+    name - name of experiment
+    params - dicitionary of parameter names to their random sampling functions
 
 Return type:
     n/a
 
 Example:
-    evo = Evolutionary(experiment)
-    evo.sample_parent()
-    evo.sample_all_params()
-    evo.add_result(loss(evo.params))
+    e = ro.Experiment('neuralnet_ftp', {
+        'batch_size' : ro.Uniform(low=5.0, high=150.0, dtype='int'),
+        'iterations': ro.Normal(mean=1000.0, std=150.0, dtype='int'),
+        'learning_rate' : ro.Uniform(low=0.0001, high=0.01, dtype='float'),
+    })
 ### add\_result
 ```py
 
@@ -121,8 +115,7 @@ def sample(self, key)
 
 
 Description:
-    Generates a randomly sampled value for given parameter, which is
-    a sampled perturbation plus the value of the current parent.
+    Generates a randomly sampled value for given parameter
 
 Parameters:
     key - name of randomly sampled parameter
@@ -143,30 +136,17 @@ def sample_all_params(self)
 
 
 
-Similar to Experiment.sample_all_params() but the parent is
-re-sampled first.
-
-
-### sample\_parent
-```py
-
-def sample_parent(self)
-
-```
-
-
-
 Description:
-    Sets and returns a parent from currently available results.
+    Generates a randomly sampled value for all specified parameters
 
 Parameters:
     n/a
 
 Return type:
-    The parent, as an OptResult
+    self.current
 
 Example:
-    evo.sample_parent()
+    e.sample_all_params()
 
 
 ### save\_state
@@ -247,7 +227,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10dbd00d0>)
+def top(self, count, fn=<function <lambda> at 0x10a2ea048>)
 
 ```
 
