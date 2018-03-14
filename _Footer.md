@@ -1,1 +1,1 @@
-To learn more about randopt, [visit the website !](http://seba-1511.github.io/randopt)
+Support the development of Randopt, [donate](http://paypal.me/seba1511).
