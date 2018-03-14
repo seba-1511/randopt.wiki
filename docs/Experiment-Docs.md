@@ -5,6 +5,7 @@ Parameters:
 
 * name - (string) name of experiment.
 * params - (dict) dicitionary of parameter names to their random sampling functions.
+* directory - (string) directory in which the experiment will be saved. Default: randopt_results
 
 Return type: n/a
 
@@ -219,7 +220,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10e0d0048>)
+def top(self, count, fn=<function <lambda> at 0x10c5d5048>)
 
 ```
 
