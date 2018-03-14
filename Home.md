@@ -59,7 +59,7 @@ Finding good hyper-parameters is crucial to any machine learning application. Bu
 **Experimental analysis**
 While automated tools can bring you a long way, nothing beats careful human analysis. Randopt offers programmatic and Web visualization interfaces to allow you to rapidly swift through your results data and find why your model is not converging.
 
-In the rest of this document describes the overall pipeline of randopt, and uses it to demonstrate how to solve a toy example. Tutorials in the side-bar provide in-depth coverage of each of randopt's features.
+The rest of this document describes the overall pipeline of randopt and uses it to  solve a simple example. Tutorials in the sidebar provide in-depth coverage of each of randopt's features.
 
 
 # Simple Example
