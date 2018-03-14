@@ -139,7 +139,7 @@ Saves the state of the random variables into a file.
 
 Parameters:
 
-* path - target filepath
+* path - (string) target filepath
 
 Return type: n/a
 
@@ -161,7 +161,7 @@ Manually set a seed value.
 
 Parameters:
 
-* seed : int
+* seed - (int) random seed.
 
 Return type: n/a
 
@@ -192,7 +192,7 @@ Sets the state of random variables from a file
 
 Parameters:
 
-* path - target filepath
+* path - (string) target filepath
 
 Return type: n/a
 
@@ -204,7 +204,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10be600d0>)
+def top(self, count, fn=<function <lambda> at 0x10abe00d0>)
 
 ```
 
@@ -214,8 +214,8 @@ Returns the top count best results. By default, minimum.
 
 Parameters:
 
-* count - integer
-* fn=leq,geq - optional, set to geq for maximal values
+* count - (int) number of results to return.
+* fn - (function) comparison function. Default: leq
 
 Return type: dict of parameters
 
