@@ -6,7 +6,9 @@
 
 # Introduction
 
-Randopt is a python package that will help you manage and run experiments. On top of that, it provides functionalities for [results analysis](Visualizing-Results) and [hyper-parameter search](Optimizing-Hyperparams). It's still in its early days, and we are working on adding more features while keeping the current streamlined workflow.
+Randopt is a python package that will help you manage and run experiments. On top of that, it provides functionalities for [results analysis](Visualizing-Results) and [hyper-parameter search](Optimizing-Hyperparams).
+
+Randopt is still in its early days and we are working on adding more features while keeping the current streamlined workflow.
 
 # Installation
 
