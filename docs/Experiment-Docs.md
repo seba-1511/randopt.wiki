@@ -1,15 +1,19 @@
 ## Class Experiment
 Description:
+
     Initializes experiment
 
 Parameters:
-    name - name of experiment
-    params - dicitionary of parameter names to their random sampling functions
+
+    * name - name of experiment
+    * params - dicitionary of parameter names to their random sampling functions
 
 Return type:
+
     n/a
 
 Example:
+
     e = ro.Experiment('neuralnet_ftp', {
         'batch_size' : ro.Uniform(low=5.0, high=150.0, dtype='int'),
         'iterations': ro.Normal(mean=1000.0, std=150.0, dtype='int'),
@@ -25,16 +29,20 @@ def add_result(self, result, data=None)
 
 
 Description:
+
     Generates a randomly sampled value for all specified parameters
 
 Parameters:
-    result - resultant value
-    data - dict of {result_name: value}
+
+    * result - resultant value
+    * data - dict of {result_name: value}
 
 Return type:
+
     n/a
 
 Example:
+
     e.add_result(loss)
 
 
@@ -48,15 +56,19 @@ def all_results(self)
 
 
 Description:
+
     Iterates through all previous results in no specific order
 
 Parameters:
+
     n/a
 
 Return type:
+
     iterator
 
 Example:
+
     for res in e.all_results():
         print res.value
 
@@ -71,15 +83,19 @@ def maximum(self)
 
 
 Description:
+
     Returns the maximum result after experimentation
 
 Parameters:
+
     n/a
 
 Return type:
+
     Maximum result
 
 Example:
+
     e.maximum()
 
 
@@ -93,15 +109,19 @@ def minimum(self)
 
 
 Description:
+
     Returns the minimum result after experimentation
 
 Parameters:
+
     n/a
 
 Return type:
+
     Minimum result
 
 Example:
+
     e.minimum()
 
 
@@ -115,15 +135,19 @@ def sample(self, key)
 
 
 Description:
+
     Generates a randomly sampled value for given parameter
 
 Parameters:
-    key - name of randomly sampled parameter
+
+    * key - name of randomly sampled parameter
 
 Return type:
+
     Value of randomly generated value for specified sampler
 
 Example:
+
     e.sample('iterations')
 
 
@@ -137,15 +161,19 @@ def sample_all_params(self)
 
 
 Description:
+
     Generates a randomly sampled value for all specified parameters
 
 Parameters:
+
     n/a
 
 Return type:
+
     self.current
 
 Example:
+
     e.sample_all_params()
 
 
@@ -159,15 +187,19 @@ def save_state(self, path)
 
 
 Description:
+
     Saves the state of the random variables into a file
 
 Parameters:
+
     path - target filepath
 
 Return type:
+
     n/a
 
 Example:
+
     e.save_state(states/curr_state.pk)
 
 
@@ -181,15 +213,19 @@ def seed(self, seed)
 
 
 Description:
+
     Manually set a seed value
 
 Parameters:
-    seed : integer
+
+    * seed : integer
 
 Return type:
+
     n/a
 
 Example:
+
     e.seed(1234)
 
 
@@ -212,38 +248,46 @@ def set_state(self, path)
 
 
 Description:
+
     Sets the state of random variables from a file
 
 Parameters:
-    path - target filepath
+
+    * path - target filepath
 
 Return type:
+
     n/a
 
 Example:
+
     e.set_state(states/curr_state.pk)
 
 
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10a2ea048>)
+def top(self, count, fn=<function <lambda> at 0x10157b048>)
 
 ```
 
 
 
 Description:
+
     Returns the top count best results. By default, minimum
 
 Parameters:
-    count - integer
-    fn=leq,geq - optional, set to geq for maximal values
+
+    * count - integer
+    * fn=leq,geq - optional, set to geq for maximal values
 
 Return type:
+
     dictionary of parameters
 
 Example:
+
     e.top(3)
 
 
