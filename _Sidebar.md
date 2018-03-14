@@ -1,1 +1,15 @@
-Here's the sidebar, but it's empty for now.
+# [Home]()
+
+# Tutorials
+
+* Understanding Randopt
+* Managing Experiments
+* Using Roviz
+* Using Ropt
+
+# Documentation
+
+* Experiment Class
+* Evolutionary Class
+* GridSearch Class
+* Samplers Class
