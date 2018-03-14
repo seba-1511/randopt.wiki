@@ -1,4 +1,4 @@
-# Package randopt.experiment.experiment Documentation
+# randopt.experiment.experiment Documentation
 
 ## Class Experiment
 Description:
@@ -229,7 +229,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10ce530d0>)
+def top(self, count, fn=<function <lambda> at 0x10ca84048>)
 
 ```
 

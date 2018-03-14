@@ -1,4 +1,4 @@
-# Package randopt.samplers Documentation
+# randopt.samplers Documentation
 
 ## Class BetaVariate
 Description:

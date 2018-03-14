@@ -1,4 +1,4 @@
-# Package randopt.experiment.grid_search Documentation
+# randopt.experiment.grid_search Documentation
 
 ## Class Choice
 None
@@ -269,7 +269,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10c0a3158>)
+def top(self, count, fn=<function <lambda> at 0x10b6810d0>)
 
 ```
 
@@ -503,7 +503,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10c0a3158>)
+def top(self, count, fn=<function <lambda> at 0x10b6810d0>)
 
 ```
 
