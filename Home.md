@@ -80,7 +80,13 @@ The randopt pipeline closely follows the machine learning workflow described abo
 3. These summaries are then available for further analysis via the programmatic API or the Web visualization utility.
 
 To illustrate this pipeline, let us work through a simple toy example.
-Our goal will be to minimize the 2-dimensional quadratic `f(x, y) = x**2 + y**2`.
+Our goal will be to minimize the 2-dimensional quadratic
+
+```python
+f = lambda x, y: x**2 + y**2
+```
+
+In order to 
 
 # Roadmap
 To follow the development of randopt, head to the [issue tracker](https://github.com/seba-1511/randopt/issues). We also happily [welcome contributions](https://github.com/seba-1511/randopt/blob/master/CONTRIBUTING.md), in case your favorite feature is missing.
