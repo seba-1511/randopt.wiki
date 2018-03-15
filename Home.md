@@ -116,7 +116,26 @@ In our case, this would be
 ```shell
 roviz.py randopt_results/simple_example/
 ```
- which should open your default browser with a visualization page.
+which should open your default browser with a visualization page.
+
+# Further Readings
+
+The simple example above was meant to demonstrate randopt's rudimentary pipeline.
+To learn more, we suggest the following resources.
+
+### Tutorials
+
+The tutorials will walk you through specific, more advanced features of randopt.
+
+1. [Managing Experiments](Managing-Experiments) explains how to work with multiple experiments. In particular it goes through the process of creating JSON summaries, how to deal with parallel/distributed experiments, how to associate experimental attachments to a JSON summaries, and suggests a way to dissociate your experimental results from your version controlled codebase.
+
+2. [Optimizing Hyperparams](Optimizing-Hyperparams) introduces the hyperparameter optimization utilities. It consists of two parts: the programmatic API and the command line interface (`ropt.py`). Currently, the supported algorithms are random search, grid search, and a simplified version of evolutionary search.
+
+3. [Visualizing Results](Visualizing-Results) covers the visualization of experimental results. It expands on the usage of the Web interface (`roviz.py`) to build a shareable visualization of results. In the second part, we build a custom visualization script to consistantly monitor the progress of an experiment from the command line.
+
+### More Examples
+
+### Documentation
 
 
 # Roadmap

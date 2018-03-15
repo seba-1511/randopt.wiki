@@ -6,4 +6,4 @@ a. Roviz
 
 b. Programmatic API
     1. Use the API to filter some results.
-    2. Create some visualization using terminaltables or mpl.
+    2. Create some visualization using terminaltables/hipsterplot to monitor the current state of an experiment.
