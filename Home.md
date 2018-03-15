@@ -86,7 +86,26 @@ Our goal will be to minimize the 2-dimensional quadratic
 f = lambda x, y: x**2 + y**2
 ```
 
-In order to 
+In order to record results, we import randopt and instanciate an experiment named `simple`.
+
+```python
+import randopt as ro
+experiment = ro.Experiment(name='simple')
+```
+
+We're now ready to create our first JSON summary.
+
+```python
+x = 3
+y = 4
+result = f(x, y)
+experiment.add_result(result, data={
+    'x': x,
+    'y': y
+})
+```
+
+
 
 # Roadmap
 To follow the development of randopt, head to the [issue tracker](https://github.com/seba-1511/randopt/issues). We also happily [welcome contributions](https://github.com/seba-1511/randopt/blob/master/CONTRIBUTING.md), in case your favorite feature is missing.
