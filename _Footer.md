@@ -1,1 +1,1 @@
-Support the development of Randopt, [donate](http://paypal.me/seba1511).
+Support the development of randopt, [donate to its maintainer](https://paypal.me/seba1511).

@@ -73,5 +73,14 @@ Code sources are available on the [GitHub repo](https://github.com/seba-1511/ran
 <img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/pipeline.png" width="75%" />
 </p>
 
+The randopt pipeline closely follows the machine learning workflow described above.
+
+1. The user annotates its current experiment to record parameters and results.
+2. Upon execution hyperparameters, results, and additional data are stored in JSON summaries.
+3. These summaries are then available for further analysis via the programmatic API or the Web visualization utility.
+
+To illustrate this pipeline, let us work through a simple toy example.
+Our goal will be to minimize the 2-dimensional quadratic `f(x, y) = x**2 + y**2`.
+
 # Roadmap
-To follow the development of randopt, head to the [issue tracker](https://github.com/seba-1511/randopt/issues). We also happily [welcome contributions](https://github.com/seba-1511/randopt/blob/master/CONTRIBUTING.md) in case your favorite feature is missing.
+To follow the development of randopt, head to the [issue tracker](https://github.com/seba-1511/randopt/issues). We also happily [welcome contributions](https://github.com/seba-1511/randopt/blob/master/CONTRIBUTING.md), in case your favorite feature is missing.
