@@ -109,6 +109,15 @@ After calling `add_result()`, you should be able to find a JSON summary in the n
 By default, all experiments will be stored in `randopt_results/`.
 This can be changed via the `directory` argument of the `Experiment` constructor.
 
+Changing the values of `x` and `y`, and running the experiment again will create more JSON summaries.
+Once multiple summaries are created, you can visualize your results by calling `roviz.py` on the directory containing your experiments.
+In our case, this would be 
+
+```shell
+roviz.py randopt_results/simple_example/
+```
+ which should open your default browser with a visualization page.
+
 
 # Roadmap
 To follow the development of randopt, head to the [issue tracker](https://github.com/seba-1511/randopt/issues). We also happily [welcome contributions](https://github.com/seba-1511/randopt/blob/master/CONTRIBUTING.md), in case your favorite feature is missing.
