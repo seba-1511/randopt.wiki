@@ -1,5 +1,5 @@
 <div style="text-align:center;">
-<p align="center"><img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/logo.png" /></p>
+<p align="center"><img src="https://github.com/seba-1511/randopt/blob/master/assets/images/logo.png" /></p>
 </div>
 
 --------------------------------------------------------------------------------
@@ -27,7 +27,7 @@ Randopt aims to simplify the typical machine learning workflow.
 </td>
 <td style="text-align:center;">
 <p align="center">
-<img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/ml_loop.png" width="100%" />
+<img src="https://github.com/seba-1511/randopt/blob/master/assets/images/ml_loop.png" width="100%" />
 </p>
 </td>
 </tr>
@@ -70,7 +70,7 @@ Code sources are available on the [GitHub repo](https://github.com/seba-1511/ran
 # Simple Example
 
 <p align="center">
-<img src="https://github.com/seba-1511/randopt/blob/wiki/assets/images/pipeline.png" width="75%" />
+<img src="https://github.com/seba-1511/randopt/blob/master/assets/images/pipeline.png" width="75%" />
 </p>
 
 The randopt pipeline closely follows the machine learning workflow described above.
