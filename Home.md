@@ -135,7 +135,20 @@ The tutorials will walk you through specific, more advanced features of randopt.
 
 ### More Examples
 
+To see some code samples, have a look at the [examples folder](https://github.com/seba-1511/randopt/tree/master/examples). A non-exhaustive selection is presented below.
+
+* [multi_params.py](https://github.com/seba-1511/randopt/blob/master/examples/multi_params.py) expands on the simple tutorial above by introducing parameter samplers and part of the programmatic API.
+* [grad_descent.py](https://github.com/seba-1511/randopt/blob/master/examples/grad_descent.py) provides an example of more complex samplers, as well as visualizing list with `roviz.py`.
+* [gs_example.py](https://github.com/seba-1511/randopt/blob/master/examples/gs_example.py) and [evo_example.py](https://github.com/seba-1511/randopt/blob/master/examples/evo_example.py) demonstrate the usage of grid search and evolutionary search, respectively.
+
 ### Documentation
+
+The full API documentation is also available on the following pages.
+
+* [Experiment Class](Experiment-Docs)
+* [Evolutionary Class](Evolutionary-Docs)
+* [GridSearch Class](GridSearch-Docs)
+* [Samplers Classes](Samplers-Docs)
 
 
 # Roadmap
