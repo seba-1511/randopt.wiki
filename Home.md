@@ -105,6 +105,9 @@ experiment.add_result(result, data={
 })
 ```
 
+After calling `add_result()`, you should be able to find a JSON summary in the newly created directory `./randopt_results/simple/`.
+By default, all experiments will be stored in `randopt_results/`.
+This can be changed via the `directory` argument of the `Experiment` constructor.
 
 
 # Roadmap
