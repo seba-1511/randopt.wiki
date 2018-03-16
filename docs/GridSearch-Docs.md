@@ -25,6 +25,22 @@ def add_result(self, *args, **kwargs)
 Same as Experiment.add_result but also refreshes the index.
 
 
+### all
+```py
+
+def all(self)
+
+```
+
+
+
+Alias for Experiment.all_results()
+
+Example:
+
+    e.all_results()
+
+
 ### all\_results
 ```py
 
@@ -44,6 +60,26 @@ Example:
 
     for res in e.all_results():
         print res.value
+
+
+### count
+```py
+
+def count(self)
+
+```
+
+
+
+Returns the number of JSON summaries.
+
+Parameters: n/a
+
+Return type: int
+
+Example:
+
+    e.count()
 
 
 ### maximum
@@ -223,7 +259,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x109a196a8>)
+def top(self, count, fn=<function <lambda> at 0x10a0946a8>)
 
 ```
 
