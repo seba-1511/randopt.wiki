@@ -1,3 +1,4 @@
+**Warning** This tutorial has not been written yet and there is [an open issue about it](https://github.com/seba-1511/randopt/issues/19). The following are ideas of what should be covered.
 
 Explain how the JSON system works, and what you can do with it.
 
