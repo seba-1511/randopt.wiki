@@ -1,3 +1,7 @@
+**Warning** This tutorial has not been written yet and there is [an open issue about it](https://github.com/seba-1511/randopt/issues/19). The following are ideas of what should be covered.
+
+The visualization script of part b.2 is already written [in the example folder](https://github.com/seba-1511/randopt/blob/master/examples/monitor.py).
+
 In two parts:
 
 a. Roviz
