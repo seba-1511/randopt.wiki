@@ -59,7 +59,8 @@ Return type: iterator
 Example:
 
     for res in e.all_results():
-        print res.value
+        print(res.result)
+        print(res.params)
 
 
 ### count
@@ -259,7 +260,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x10a0946a8>)
+def top(self, count, fn=<function <lambda> at 0x104be4730>)
 
 ```
 

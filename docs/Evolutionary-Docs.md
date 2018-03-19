@@ -23,7 +23,7 @@ Example:
 ### add\_result
 ```py
 
-def add_result(self, result, data=None)
+def add_result(self, result, data=None, attachment=None)
 
 ```
 
@@ -35,6 +35,7 @@ Parameters:
 
 * result - (float) value for the current set of hyperparameters.
 * data - (dict) additional logging data.
+* attachment - (dict) attachment data excluded from JSON summary.
 
 Return type: n/a
 
@@ -77,7 +78,8 @@ Return type: iterator
 Example:
 
     for res in e.all_results():
-        print res.value
+        print(res.result)
+        print(res.params)
 
 
 ### count
@@ -189,7 +191,7 @@ Sets and returns a parent from currently available results.
 
 Parameters: n/a
 
-Return type: OptResult, the parent result.
+Return type: JSONSummary, the parent result.
 
 Example:
 
@@ -274,7 +276,7 @@ Example:
 ### top
 ```py
 
-def top(self, count, fn=<function <lambda> at 0x100c4e6a8>)
+def top(self, count, fn=<function <lambda> at 0x109a97730>)
 
 ```
 
