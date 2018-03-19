@@ -155,4 +155,44 @@ evo.add_result(result)
 
 # Ropt.py
 
-2. Describe how to use ropt.py, as a way to avoid re-writing the same boilerplate code. (and point to useful commandr)
+    Describe how to use ropt.py, as a way to avoid re-writing the same boilerplate code. (and point to useful commandr)
+
+If our experiment takes can take its parameters as command line arguments (e.g. by using [commandr](https://github.com/tellapart/commandr)), then we can use ropt.py.
+
+The command has the following form:
+
+~~~shell
+ROPT_ARG1=value1 ROPT_ARG2=value2 ropt.py my_experiment_command --arg1='Sampler1()' --arg2='Sampler2()'
+~~~
+
+where the ROPT_ARG can be
+
+* `ROPT_NSEARCH`: the number of searches to run. (Default is infinity)
+* `ROPT_NAME`: name of the experiment. (No default)
+* `ROPT_DIR`: directory of the experiment. (Default is `randopt_results`) 
+* `ROPT_TYPE`: the type of search to perform. (Default is `Experiment`, ie random search)
+
+**Note** no spaces in the samplers and samplers surrounded by quotes (single or double) and passed via =.
+
+The following sub-sections generate the same search process as the ones in the programmatic API.
+
+## Random Search
+
+~~~shell
+ROPT_NSEARCH=15 ropt.py simple_example.py --x='Gaussian(0.0,0.6)' --y='Uniform(-0.3,0.3)'
+~~~
+
+## Grid Search
+
+~~~shell
+ROPT_NSEARCH=6 ROPT_TYPE=GridSearch ROPT_NAME=simple_example ropt.py simple_example.py --x='Choice([1,2,3])' --y='Choice([-1,1])'
+~~~
+
+
+## Evolutionary Search
+
+~~~shell
+ROPT_NSEARCH=6 ROPT_TYPE=Evolutionary ROPT_NAME=simple_example ropt.py simple_example.py --x='Gaussian(0.0,0.4)' --y='Gaussian(0.0,0.001)'
+~~~
+
+
