@@ -1,11 +1,7 @@
-**Warning** This tutorial has not been written yet and there is [an open issue about it](https://github.com/seba-1511/randopt/issues/19). The following are ideas of what should be covered.
+**Warning** This tutorial is not complete yet and there is [an open issue about it](https://github.com/seba-1511/randopt/issues/19).
 
 Some examples that cover the discussed functionalities are available in the example folder. ([here](https://github.com/seba-1511/randopt/blob/master/examples/gs_example.py) and [here](https://github.com/seba-1511/randopt/blob/master/examples/evo_example.py))
 
-Two parts:
-
-1. Describe how to use the programmatic search. (Random, Grid, Evolutionary)
-2. Describe how to use ropt.py, as a way to avoid re-writing the same boilerplate code. (and point to useful commandr)
 
 ----------------------------------------------------
 
@@ -145,5 +141,9 @@ In the above, we also define a custom `fitness` function which will be used to s
 Again, this wrapper behaves like an experiment with the additional `sample_parent()` method.
 Just as for `GridSearch` and `refresh_index()`, `sample_parent()` is automatically invoked when calling `sample_all_params()` but not with `sample('x')`.
 
+TODO: Mention that we need to populate with some initial results.
 
-# `Ropt.py`
+
+# Ropt.py
+
+2. Describe how to use ropt.py, as a way to avoid re-writing the same boilerplate code. (and point to useful commandr)
