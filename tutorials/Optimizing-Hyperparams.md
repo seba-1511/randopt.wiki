@@ -132,7 +132,7 @@ exp = ro.Experiment('simple_example', params={
     'y': ro.Gaussian(0.0, 0.001)
 })
 fitness = lambda res1, res2: res1.result <= res2.result
-evo = ro.Evolutionary(exp, fitness=fitness)
+evo = ro.Evolutionary(exp, elite_size=3, fitness=fitness)
 ~~~
 
 In this case, the samplers passed to `Experiment` will be used to generate the perturbations of each parameter.
@@ -140,8 +140,17 @@ In the above, we also define a custom `fitness` function which will be used to s
 
 Again, this wrapper behaves like an experiment with the additional `sample_parent()` method.
 Just as for `GridSearch` and `refresh_index()`, `sample_parent()` is automatically invoked when calling `sample_all_params()` but not with `sample('x')`.
+Moreover, the `Evolutionary` wrapper requires some JSON sumarries need to exist so we'll have to create one first.
 
-TODO: Mention that we need to populate with some initial results.
+~~~python
+exp.x = 1
+exp.y = 1
+result = f(exp.x, exp.y)
+exp.add_result(result)
+evo.sample_all_params()
+result = f(evo.x, evo.y)
+evo.add_result(result)
+~~~
 
 
 # Ropt.py
