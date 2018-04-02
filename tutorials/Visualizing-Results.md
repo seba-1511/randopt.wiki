@@ -109,6 +109,8 @@ The resulting script is available in [in the example folder](https://github.com/
 <p align="center"><img src="https://github.com/seba-1511/randopt/blob/master/assets/images/monitor_screenshot.png" /></p>
 </div>
 
+**Note** The version available in the example folder has some more bells and whistles but relies exactly on the same API.
+
 Since we'll use live plotting and fancy tables, we'll have to first install a few requirements.
 
 ```shell
@@ -200,4 +202,3 @@ def plot_statistics(counts, timings, minimums, maximums, name='Experiment'):
     plt.pause(0.05)
 ```
 
-**Note** The version available in the example folder has some more bells and whistles but relies exactly on the same API.
