@@ -13,7 +13,11 @@ It is divided in two parts.
 # Roviz.py
 
 <div style="text-align:center;">
-<p align="center"><img src="https://github.com/seba-1511/randopt/blob/master/assets/images/roviz_overview.png" style="max-width:80%;" /></p>
+<p align="center">
+<a href="https://cdn.rawgit.com/seba-1511/randopt/78d6c244/assets/html/simple_saved_report.html">
+<img src="https://github.com/seba-1511/randopt/blob/master/assets/images/roviz_overview.png" style="max-width:80%;" />
+</a>
+</p>
 </div>
 
 
