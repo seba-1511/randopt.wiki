@@ -102,13 +102,102 @@ As an example, we plotted the influence of X and Y on the results, together with
 # Programmatic API
 
 Now that we've seen how to generate HTML reports using roviz, let's have a look at how we can use the programmatic API to build custom visualization.
-Our task will be to write a monitoring interface for hyperparameter optimization.
+Our task will be to write a live monitoring interface for hyperparameter optimization.
 The resulting script is available in [in the example folder](https://github.com/seba-1511/randopt/blob/master/examples/monitor.py) and will look like the following image.
 
 <div style="text-align:center;">
 <p align="center"><img src="https://github.com/seba-1511/randopt/blob/master/assets/images/monitor_screenshot.png" /></p>
 </div>
 
+Since we'll use live plotting and fancy tables, we'll have to first install a few requirements.
 
-1. Use the API to filter some results.
-2. Create some visualization using terminaltables/mpl/bashplotlib to monitor the current state of an experiment.
+```shell
+pip install matplotlib terminaltables
+```
+
+Our monitoring program will be executed by calling `python monitor.py path/to/experiment`. Therefore we'll begin by parsing the experiment path and name, and will open the specified experiment.
+
+```python
+exp_path = sys.argv[1]
+if exp_path[-1] == '/':
+    exp_path = exp_path[:-1]
+exp_dir, exp_name = os.path.split(exp_path)
+exp = ro.Experiment(exp_name, directory=exp_dir)
+```
+
+We'll also instanciate lists for values to be plotted tracked, namely the minimum and maximum results, number of experiments ran, and time elapsed since the monitoring started.
+
+```python
+start_time = time.time()
+timings = []
+minimums = []
+maximums = []
+counts = []
+```
+
+Conveniently, randopt offers direct access to the minimum/maximum results via the `.minimum()` and `.maximum()` methods.
+Using those, we can write the core of our program.
+
+```python
+while True:
+    minimums.append(exp.minimum().result)
+    maximums.append(exp.maximum().result)
+    counts.append(exp.count())
+    timings.append(time.time() - start_time)
+    plot_statistics(counts, timings, minimums, maximums, exp_name)
+    table = table_statistics(
+        counts, timings, minimums, maximums, exp_name)
+    print(table)
+    time.sleep(5)
+```
+
+Namely, we'll fetch the minimum and maximum results every 5 seconds, track them in our instanciated lists, and then update our plot and print the summarizing table.
+Notice than when fetching the minimums/maximum results, randopt goes through the entire set of saved JSON summaries.
+
+All that remains to be done is to write the functions `table_statistics()` and `plot_statistics()`.
+Since these mostly rely on external programs, we do not provide extensive explanations on their implementation.
+
+**Create Table of Statistics**
+```python
+def table_statistics(counts, timings, minimums, maximums, name='Experiment'):
+    minimum = "{0:.3f}".format(minimums[-1])
+    maximum = "{0:.3f}".format(maximums[-1])
+    timing = "{0:.2f}".format(timings[-1])
+    data = [
+        ['Results Count', 'Minimum Result', 'Maximum Result', 'Time Elapsed'],
+        [counts[-1], minimum, maximum, timing],
+    ]
+    table = SingleTable(data, name)
+    table.inner_heading_row_border = True
+    table.inner_row_border = True
+    table.inner_column_border = True
+    table.outer_border = False
+    table.justify_columns = {0: 'center', 1: 'center', 2: 'center', 3: 'center'}
+    return table.table
+```
+
+**Plot Statistics**
+```python
+def plot_statistics(counts, timings, minimums, maximums, name='Experiment'):
+    plt.ion()
+    plt.clf()
+
+    # Min subplot
+    plt.subplot(211)
+    plt.title('Experiment ' + name + ' Statistics')
+    plt.plot(counts, minimums, label='Minimum')
+    plt.legend()
+    plt.ylabel('Result')
+
+    # Min subplot
+    plt.subplot(212)
+    plt.plot(counts, maximums, label='Maximum')
+    plt.legend()
+    plt.xlabel('Number of experiments')
+    plt.ylabel('Result')
+
+    # This renders the figure
+    plt.pause(0.05)
+```
+
+**Note** The version available in the example folder has some more bells and whistles but relies exactly on the same API.
