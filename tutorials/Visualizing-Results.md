@@ -17,6 +17,10 @@ It is divided in two parts.
 <a href="https://cdn.rawgit.com/seba-1511/randopt/5f8ab08a/assets/html/simple_saved_report.html">
 <img src="https://github.com/seba-1511/randopt/blob/master/assets/images/roviz_overview.png" style="max-width:80%;" />
 </a>
+<br />
+<a href="https://cdn.rawgit.com/seba-1511/randopt/5f8ab08a/assets/html/simple_saved_report.html">
+<b>Web Interface Demo</b>
+</a>
 </p>
 </div>
 
