@@ -14,7 +14,7 @@ It is divided in two parts.
 
 <div style="text-align:center;">
 <p align="center">
-<a href="https://cdn.rawgit.com/seba-1511/randopt/78d6c244/assets/html/simple_saved_report.html">
+<a href="https://cdn.rawgit.com/seba-1511/randopt/5f8ab08a/assets/html/simple_saved_report.html">
 <img src="https://github.com/seba-1511/randopt/blob/master/assets/images/roviz_overview.png" style="max-width:80%;" />
 </a>
 </p>
@@ -54,7 +54,7 @@ We can then generate the web interface by calling
 roviz.py randopt_results/simple_example
 ```
 
-which should open your default browser with a web page similar to [this one](https://cdn.rawgit.com/seba-1511/randopt/78d6c244/assets/html/simple_example.html).
+which should open your default browser with a web page similar to [this one](https://cdn.rawgit.com/seba-1511/randopt/5f8ab08a/assets/html/simple_example.html).
 To create this file, roviz goes through all saved JSON summaries and concatenates them as a JSON list.
 It then parses an HTML template and replaces placeholder values by the ones from the JSON summary.
 This means that all results are available in the HTML file and that a new file must be generated whenever new JSON summaries are created.
@@ -97,7 +97,7 @@ A JavaScript function reads the code of the current page in order to recreate th
 Then, the state of the dynamic Web application (AngularJS) is read and overwritten in the HTML template.
 This new HTML template is then opened in the new browser tab.
 
-As an example, we plotted the influence of X and Y on the results, together with the random convergence values and saved this report. You can access [this demonstration here](https://cdn.rawgit.com/seba-1511/randopt/78d6c244/assets/html/simple_saved_report.html).
+As an example, we plotted the influence of X and Y on the results, together with the random convergence values and saved this report. You can access [this demonstration here](https://cdn.rawgit.com/seba-1511/randopt/5f8ab08a/assets/html/simple_saved_report.html).
 
 # Programmatic API
 
