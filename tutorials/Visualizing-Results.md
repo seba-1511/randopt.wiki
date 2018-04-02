@@ -1,16 +1,4 @@
-**Warning** This tutorial has not been written yet and there is [an open issue about it](https://github.com/seba-1511/randopt/issues/19). The following are ideas of what should be covered.
-
-The visualization script of part b.2 is already written [in the example folder](https://github.com/seba-1511/randopt/blob/master/examples/monitor.py).
-
-In two parts:
-
-a. Roviz
-    1. Explain how roviz.py generates the HTML.
-    2. Explain how to use roviz.py, and how to export a visualization page.
-
-b. Programmatic API
-    1. Use the API to filter some results.
-    2. Create some visualization using terminaltables/mpl/bashplotlib to monitor the current state of an experiment.
+**Warning** This tutorial is not complete and there is [an open issue about it](https://github.com/seba-1511/randopt/issues/19).
 
 ----------------------------------------------------
 
@@ -23,6 +11,11 @@ It is divided in two parts.
 2. Using the randopt's programmatic API, we'll create a visualization tool to monitor the state of a hyperparameter search experiment.
 
 # Roviz.py
+
+<div style="text-align:center;">
+<p align="center"><img src="https://github.com/seba-1511/randopt/blob/master/assets/images/roviz_overview.png" style="max-width:80%;" /></p>
+</div>
+
 
 ## Generating the Web Interface
 
@@ -57,7 +50,7 @@ We can then generate the web interface by calling
 roviz.py randopt_results/simple_example
 ```
 
-which should open your default browser with a web page similar to [this one](https://rawgit.com/seba-1511/randopt/master/assets/html/simple_example.html).
+which should open your default browser with a web page similar to [this one](https://cdn.rawgit.com/seba-1511/randopt/78d6c244/assets/html/simple_example.html).
 To create this file, roviz goes through all saved JSON summaries and concatenates them as a JSON list.
 It then parses an HTML template and replaces placeholder values by the ones from the JSON summary.
 This means that all results are available in the HTML file and that a new file must be generated whenever new JSON summaries are created.
@@ -100,8 +93,11 @@ A JavaScript function reads the code of the current page in order to recreate th
 Then, the state of the dynamic Web application (AngularJS) is read and overwritten in the HTML template.
 This new HTML template is then opened in the new browser tab.
 
-As an example, we plotted the influence of X and Y on the results, together with the random convergence values and saved this report. You can access [this demonstration here](https://rawgit.com/seba-1511/randopt/master/assets/html/simple_example.html).
+As an example, we plotted the influence of X and Y on the results, together with the random convergence values and saved this report. You can access [this demonstration here](https://cdn.rawgit.com/seba-1511/randopt/78d6c244/assets/html/simple_saved_report.html).
 
 # Programmatic API
 
+1. Use the API to filter some results.
+2. Create some visualization using terminaltables/mpl/bashplotlib to monitor the current state of an experiment.
 
+The visualization script of part b.2 is already written [in the example folder](https://github.com/seba-1511/randopt/blob/master/examples/monitor.py).
