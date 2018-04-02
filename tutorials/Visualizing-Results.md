@@ -101,7 +101,14 @@ As an example, we plotted the influence of X and Y on the results, together with
 
 # Programmatic API
 
+Now that we've seen how to generate HTML reports using roviz, let's have a look at how we can use the programmatic API to build custom visualization.
+Our task will be to write a monitoring interface for hyperparameter optimization.
+The resulting script is available in [in the example folder](https://github.com/seba-1511/randopt/blob/master/examples/monitor.py) and will look like the following image.
+
+<div style="text-align:center;">
+<p align="center"><img src="https://github.com/seba-1511/randopt/blob/master/assets/images/monitor_screenshot.png" /></p>
+</div>
+
+
 1. Use the API to filter some results.
 2. Create some visualization using terminaltables/mpl/bashplotlib to monitor the current state of an experiment.
-
-The visualization script of part b.2 is already written [in the example folder](https://github.com/seba-1511/randopt/blob/master/examples/monitor.py).
