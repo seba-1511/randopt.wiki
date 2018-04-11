@@ -11,11 +11,13 @@ Return type: n/a
 
 Example:
 
-    e = ro.Experiment('exp_name', {
-        'batch_size' : ro.Uniform(low=5.0, high=150.0, dtype='int'),
-        'iterations': ro.Normal(mean=1000.0, std=150.0, dtype='int'),
-        'learning_rate' : ro.Uniform(low=0.0001, high=0.01, dtype='float'),
-    })
+```python
+e = ro.Experiment('exp_name', {
+    'batch_size' : ro.Uniform(low=5.0, high=150.0, dtype='int'),
+    'iterations': ro.Normal(mean=1000.0, std=150.0, dtype='int'),
+    'learning_rate' : ro.Uniform(low=0.0001, high=0.01, dtype='float'),
+})
+```
 ### add\_result
 ```py
 
@@ -39,7 +41,6 @@ Example:
 
     e.add_result(loss)
 
-
 ### all
 ```py
 
@@ -54,7 +55,6 @@ Alias for Experiment.all_results()
 Example:
 
     e.all_results()
-
 
 ### all\_results
 ```py
@@ -77,7 +77,6 @@ Example:
         print(res.result)
         print(res.params)
 
-
 ### count
 ```py
 
@@ -96,7 +95,6 @@ Return type: int
 Example:
 
     e.count()
-
 
 ### maximum
 ```py
@@ -117,7 +115,6 @@ Example:
 
     e.maximum()
 
-
 ### minimum
 ```py
 
@@ -136,7 +133,6 @@ Return type: float
 Example:
 
     e.minimum()
-
 
 ### sample
 ```py
@@ -159,7 +155,6 @@ Example:
 
     e.sample('iterations')
 
-
 ### sample\_all\_params
 ```py
 
@@ -178,7 +173,6 @@ Return type: dict of parameters and values.
 Example:
 
     e.sample_all_params()
-
 
 ### save\_state
 ```py
@@ -201,7 +195,6 @@ Example:
 
     e.save_state(states/curr_state.pk)
 
-
 ### seed
 ```py
 
@@ -222,7 +215,6 @@ Return type: n/a
 Example:
 
     e.seed(1234)
-
 
 ### set
 ```py
@@ -254,7 +246,6 @@ Example:
 
     e.set_state(states/curr_state.pk)
 
-
 ### top
 ```py
 
@@ -276,7 +267,6 @@ Return type: dict of parameters
 Example:
 
     e.top(3)
-
 
 
 
